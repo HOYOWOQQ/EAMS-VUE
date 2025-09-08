@@ -1,0 +1,12 @@
+diff a/src/components/Layout/Sidebar.vue b/src/components/Layout/Sidebar.vue	(rejected hunks)
+@@ -149,8 +149,8 @@
+     title: "通知公告",
+     icon: "📢",
+     items: [
+-      { label: "公告管理", route: "/notice/announcements" },
+-      { label: "通知發送", route: "/notice/send" },
++      { label: "公告管理", route: "/notices" },
++      { label: "通知發送", route: "/notices/create" },
+       { label: "訊息中心", route: "/notice/message" },
+       { label: "家長聯絡", route: "/notice/parent" },
+     ],
